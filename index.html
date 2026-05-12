@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ToDo Website</title>
+    <link rel="icon" type="image/png" href="./images/Logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="todo">
+            <div class="Icons">
+                <div class="Name">
+                    <h2>
+                        Focus Forge
+                        <img src="./images/icon.png" alt="To-do logo">
+                    </h2>
+                </div>
+
+                <div class="right-icons">
+                    <img id="theme-icon" src="./images/light.png" alt="Theme">
+                    <img id="delete" src="./images/delete.png" alt="Delete">
+                </div>
+            </div>
+
+
+
+            <div class="row">
+                <input type="text" id="input-box" placeholder="Add your text">
+                <button onclick="addtask()">Add</button>
+            </div>
+
+            <div class="titles">
+                <h4 id="complete">All</h4>
+                <h4 id="pend">Pending</h4>
+                <h4 id="done">Completed</h4>
+                <small id="task-status">0 tasks left></small>
+            </div>
+
+
+
+            <ul id="list-container">
+                <!-- <li class="checked">Task 1</li>
+             <li>Task 2</li>
+             <li>Task 3</li> -->
+            </ul>
+            <h4 id="progress-tag">Progress</h4>
+
+            <div class="progress-container">
+                <div class="progress-box">
+                    <div id="progress-bar"></div>
+                </div>
+
+                <small id="progress-text">0 / 0 completed</small>
+            </div>
+        </div>
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
